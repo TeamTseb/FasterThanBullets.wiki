@@ -1,4 +1,4 @@
-Matt - Chief Marketer/Deputy Designer/Scrum-Lord
+Matt - Chief Marketer/Deputy Designer/Scrum-Master
 
 
 Mitch - Chief Designer/Deputy Marketer
