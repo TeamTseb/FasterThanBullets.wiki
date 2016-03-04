@@ -1,1 +1,1 @@
-*Add a small account of what was done each dev day below*
+Here is where the scrum-master records all the daily events in detail:
