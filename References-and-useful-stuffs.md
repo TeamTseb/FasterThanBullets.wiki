@@ -2,6 +2,10 @@
 
 ## Please also try and include an indication of quality of the source when you post it
 
+### Loading and using sound in JavaScript
+
+#### [Example One](http://www.w3schools.com/games/game_sound.asp) (9/10)
+
 ### Loading and using images in JavaScript
 
 #### [Example One](http://www.w3schools.com/games/game_images.asp) (8/10)
