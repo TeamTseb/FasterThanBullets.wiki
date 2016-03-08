@@ -1,7 +1,7 @@
-Matt - Scrum-Master
+Matt - Scrum Master / Designer / Tester
 
 
-Mitch - Chief Designer/Deputy Marketer
+Mitch - Chief Designer/Deputy Marketer / Tester
 
 
 John - Chief Programmer/Deputy Architect
