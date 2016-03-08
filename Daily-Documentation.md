@@ -11,4 +11,10 @@ John also uploaded our base code with a touch of editing - It is based off of as
 
 We also made a wiki page for group ideas and will add new ideas and inputs for coding-developement.
 
+# Day 2: March 8'th 
+
+Today was our second day of work. We had our first standup meeting which was effective as we talked about all the things done over the weekend and what the plan of attack was for today. John agreed to continue to work on javascript code, charlie helping him and writing some of our issues and coming up with idea. Mitch worked on the actually HTML/CSS of the website with help from matt. Matt worked on creating a burndown chart, updating github, and working on the 'design' of the website. 
+
+
+
 
