@@ -28,3 +28,7 @@
 #### [Example 4](http://www.w3schools.com/tags/canvas_rotate.asp) (7/10)
 
 --- Current base for the square and rotating square code
+
+### [Example 5](http://www.w3schools.com/games/game_rotation.asp) (?/10)
+
+--- Possible holy grail of rotation in JavaScript
