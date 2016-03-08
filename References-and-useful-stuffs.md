@@ -2,6 +2,10 @@
 
 ## Please also try and include an indication of quality of the source when you post it
 
+### Loading and using images in JavaScript
+
+#### [Example One](http://www.w3schools.com/games/game_images.asp) (8/10)
+
 ### Rotating images in JavaScript
 
 #### [Example One](http://www.go4expert.com/articles/simple-image-rotation-javascript-t1012/) (5/10)
