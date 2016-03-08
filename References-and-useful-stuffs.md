@@ -8,10 +8,6 @@
 
 --- Shows how to load an image in JavaScript
 
-#### [Example Two](http://www.w3schools.com/games/game_images.asp) (9.5/10)
-
---- Shows how to load an image on the canvas in JavaScript
-
 ### Loading and using images in JavaScript
 
 #### [Example One](http://www.w3schools.com/games/game_images.asp) (8/10)
