@@ -16,24 +16,21 @@ _There is also a indication of the quality of the source, it is out of ten__
 
  [Example One](http://www.go4expert.com/articles/simple-image-rotation-javascript-t1012/) (Quality Evaluation: 5)
 
-
  [Example Two](http://stackoverflow.com/questions/16794310/rotate-image-with-javascript) (Quality Evaluation: 8)
 
---- Do more research/reading into CSS's "transform" function. Seems quite useful. 
-
+--- More information on CSS's "transform" function, a rather useful website. 
 
  [Example 3](https://www.developphp.com/video/JavaScript/Transform-Rotate-Image-Spin-Smooth-Animation-Tutorial) (Quality Evaluation: 7.5)
 
 --- Also includes a video as well as a written tutorial. 
 
-
  [Example 4](http://www.w3schools.com/tags/canvas_rotate.asp) (Quality Evaluation: 7)
 
 --- Current base for the square and rotating square code
 
- [Example 5](http://www.w3schools.com/games/game_rotation.asp) (Quality Evaluation: ?)
+ [Example 5](http://www.w3schools.com/games/game_rotation.asp) (Quality Evaluation: 6.5)
 
---- Possible holy grail of rotation in JavaScript
+--- An explanation on how to rotate in JavaScript
 
 
 ### Useful Websites: 
