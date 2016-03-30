@@ -38,6 +38,7 @@
 
 ### Useful Websites: 
 
-1. http://getbootstrap.com/
-2. http://imgur.com/ 
-3. google.com
+1. http://getbootstrap.com/ - HTML Framework to make your site look nice. 
+2. http://imgur.com/ -Upload your images here and then embed to github
+3. https://github.com - Upload your work 
+4. https://mail.google.com - To contact eachother
