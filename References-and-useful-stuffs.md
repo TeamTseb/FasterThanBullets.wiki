@@ -34,3 +34,9 @@
 ### [Example 5](http://www.w3schools.com/games/game_rotation.asp) (?/10)
 
 --- Possible holy grail of rotation in JavaScript
+
+
+### Useful Websites: 
+
+1. Www.bootstrap.com 
+2. http://imgur.com/ 
