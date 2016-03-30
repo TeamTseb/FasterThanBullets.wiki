@@ -1,4 +1,4 @@
-Here is where the scrum-master records all the daily events in detail:
+This is the page where our daily activities and accumulative progress is recorded:
 
 # Day 1: March 4
 
