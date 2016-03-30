@@ -38,5 +38,6 @@
 
 ### Useful Websites: 
 
-1. Www.bootstrap.com 
+1. http://getbootstrap.com/
 2. http://imgur.com/ 
+3. google.com
