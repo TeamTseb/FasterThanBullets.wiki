@@ -1,6 +1,6 @@
 #This is where anyone can put links to solutions/guides on how to solve problems we have had to check back on
 
-_There is also a indication of the quality of the source, it is out of ten__
+_There is also a indication of the quality of the source, it is out of ten_
 
 ### Loading and using sound in JavaScript
 
@@ -33,9 +33,10 @@ _There is also a indication of the quality of the source, it is out of ten__
 --- An explanation on how to rotate in JavaScript
 
 
-### Useful Websites: 
+### Useful Websites for general information: 
 
-1. http://getbootstrap.com/ - HTML Framework to make your site look nice. 
-2. http://imgur.com/ -Upload your images here and then embed to github
-3. https://github.com - Upload your work 
-4. https://mail.google.com - To contact one-another
+1. http://stackoverflow.com/ - An excellent source of solutions to problems in many different coding languages.
+2. http://getbootstrap.com/ - The most-used HTML Framework to further enhance aesthetics. 
+3. http://imgur.com/ - A site that is beneficial to the process of uploading images on the website and then embedding to Github
+4. https://github.com - The site you are on!  
+5. https://mail.google.com - A useful to to ensure quick and efficient communication between different group members.
