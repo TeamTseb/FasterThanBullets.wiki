@@ -1,8 +1,8 @@
-# This is the wiki for the Group # 2 (TSEB's) Project.
+# This page is where Group 2 will record and observations, progress and results in developing their HTML/JavaScript/CSS website.
 
-On this wiki, the scrum master will record all of our activities and document everything that occurs.
+Inside this Wiki is the daily-documentation, the burn-down chart, and other pertinent-miscellaneous information regarding the project.
 
-###  Group Name: **TSEB**
+###  Group Number: 2
 ###  Game Name: FasterThenBullets
-###  Team Members: Matt, Mitch, John, Charlie
+###  Team Members: Matt, Mitch, John and Charlie
 
