@@ -14,7 +14,12 @@
 **Technology used:**
 - Mitch used GitHub, the Github Desktop Client, Google Chrome as his main web browser and coded with Adobe Dreamweaver
 
-**John** - Chief Programmer / Deputy Architect
+# **John** 
 
+**Roles as a group member:**
+- Chief Programmer / Deputy Architect
 
-**Charlie** - Chief Architect / Deputy Programmer
+**Technology Used:**
+- John used GitHub, the GitHub Desktop Client, Google Chrome as his main web browser, coded with Sublime Text 3 (with package control) and used Adobe Photoshop to create the images within our game
+
+# **Charlie** - Chief Architect / Deputy Programmer
