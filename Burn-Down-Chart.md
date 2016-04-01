@@ -9,5 +9,5 @@ Here is our burn-down chart that we have created. A burn down chart is essential
 ### Burndown Chart as of March 30
 ![Image of BDC](http://i.imgur.com/32q3wIu.png)
 
-### Burndown Chart as of April 1st
+### Burndown Chart as of April 1
 ![](http://i.imgur.com/u8n9TIi.png)
