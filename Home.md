@@ -1,4 +1,4 @@
-# Welcome to the Team T-SEB: FasterThanBullets Wiki!
+# Welcome to the Team T-SEB: The FasterThanBullets Wiki!
 
 ##_This page is where Group 2 will record and observations, progress and results in developing their HTML/JavaScript/CSS website._
 
