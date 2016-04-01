@@ -1,15 +1,15 @@
 # **Matt** 
 
 **Roles as a group member:**
-- Scrum Master / Designer / Tester / Wiki Administrator
+- Scrum Master / Designer / Tester / Wiki Maintainer
 
 **Technology used:**
-- Matt used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and Adobe Photoshop to create our team photo
+- Matt used GitHub for his commits to our project, Google Chrome as his main web browser and Adobe Photoshop to create our team photo
 
 # **Mitch** 
 
 **Roles as a group member:**
-- Chief Designer / Code Tester / Wiki Maintainer
+- Chief Designer / Code Tester / / Wiki Maintainer
 
 **Technology used:**
 - Mitch used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and coded with the Adobe Dreamweaver IDE
@@ -25,7 +25,7 @@
 # **Charlie** 
 
 **Roles as a group member:**
-- Chief Architect / Deputy Programmer
+- Chief Architect / Deputy Programmer / Wiki Maintainer
 
 **Technology Used:**
-- Charlie used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and coded with the Adobe Dreamweaver IDE 
+- Charlie used GitHub and the GitHub Desktop Client for his commits to our project, Google Chrome as his main web browser and coded with the Adobe Dreamweaver IDE.
