@@ -24,4 +24,4 @@ Here is where the group lists ideas, similar to user-stories.
 - New Colors in actual game for instructions 
 - Make a frame rate monitor ✓  
 - Make an option for sound or not ✓  
-- Make avicon for actual game (not html homepage website) 
+- Make favicon for actual game (not html homepage website) 
